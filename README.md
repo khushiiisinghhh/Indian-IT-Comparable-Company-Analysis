@@ -43,4 +43,4 @@ The [companion DCF](https://github.com/khushiiisinghhh/TCS-Equity-Research-DCF-V
 
 The two projects also use different balance sheet dates and definitions. The DCF uses March 2026 Cash & Bank from the original export. This comparison uses September 2026 cash and cash equivalents and includes minority interests for all five companies.
 
-*Prepared with OpenAI Codex assistance for data collection, financial modelling, verification and writing.*
+
